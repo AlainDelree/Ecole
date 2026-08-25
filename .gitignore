@@ -22,7 +22,6 @@ staticfiles/
 local_settings.py
 
 # Variables d'environnement
-.env
 .env.local
 
 # Éditeurs
@@ -34,4 +33,3 @@ local_settings.py
 # OS
 .DS_Store
 Thumbs.db
-comptes_test.md
