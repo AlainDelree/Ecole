@@ -22,7 +22,8 @@ staticfiles/
 local_settings.py
 
 # Variables d'environnement
-.env.local
+.env*
+!.env.example
 
 # Éditeurs
 .vscode/
